@@ -1,0 +1,6 @@
+C:\Users\genau_lgo0yt5\Desktop\שיעורים פרטים\Shopz0.1\Model\bin\Debug\Model.dll
+C:\Users\genau_lgo0yt5\Desktop\שיעורים פרטים\Shopz0.1\Model\bin\Debug\Model.pdb
+C:\Users\genau_lgo0yt5\Desktop\שיעורים פרטים\Shopz0.1\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\genau_lgo0yt5\Desktop\שיעורים פרטים\Shopz0.1\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\genau_lgo0yt5\Desktop\שיעורים פרטים\Shopz0.1\Model\obj\Debug\Model.dll
+C:\Users\genau_lgo0yt5\Desktop\שיעורים פרטים\Shopz0.1\Model\obj\Debug\Model.pdb

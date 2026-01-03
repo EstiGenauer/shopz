@@ -1,0 +1,9 @@
+C:\Users\genau_lgo0yt5\Desktop\שיעורים פרטים\Shopz0.1\ViewModle\bin\Debug\ViewModle.dll
+C:\Users\genau_lgo0yt5\Desktop\שיעורים פרטים\Shopz0.1\ViewModle\bin\Debug\ViewModle.pdb
+C:\Users\genau_lgo0yt5\Desktop\שיעורים פרטים\Shopz0.1\ViewModle\bin\Debug\Model.dll
+C:\Users\genau_lgo0yt5\Desktop\שיעורים פרטים\Shopz0.1\ViewModle\bin\Debug\Model.pdb
+C:\Users\genau_lgo0yt5\Desktop\שיעורים פרטים\Shopz0.1\ViewModle\obj\Debug\ViewModel.csproj.AssemblyReference.cache
+C:\Users\genau_lgo0yt5\Desktop\שיעורים פרטים\Shopz0.1\ViewModle\obj\Debug\ViewModel.csproj.CoreCompileInputs.cache
+C:\Users\genau_lgo0yt5\Desktop\שיעורים פרטים\Shopz0.1\ViewModle\obj\Debug\ViewModel.csproj.Up2Date
+C:\Users\genau_lgo0yt5\Desktop\שיעורים פרטים\Shopz0.1\ViewModle\obj\Debug\ViewModle.dll
+C:\Users\genau_lgo0yt5\Desktop\שיעורים פרטים\Shopz0.1\ViewModle\obj\Debug\ViewModle.pdb

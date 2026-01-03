@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shopz0.1", "Shopz0.1\Shopz0.1.csproj", "{CE79B5DA-4CB4-4602-B8A6-04CA6EC612C9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Model", "Model\Model.csproj", "{46A60761-DDB5-408C-AB32-BE2854411E2C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ViewModel", "ViewModle\ViewModel.csproj", "{24ED7024-F466-4085-BF9A-09974CBDD23F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CE79B5DA-4CB4-4602-B8A6-04CA6EC612C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE79B5DA-4CB4-4602-B8A6-04CA6EC612C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE79B5DA-4CB4-4602-B8A6-04CA6EC612C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE79B5DA-4CB4-4602-B8A6-04CA6EC612C9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46A60761-DDB5-408C-AB32-BE2854411E2C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46A60761-DDB5-408C-AB32-BE2854411E2C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46A60761-DDB5-408C-AB32-BE2854411E2C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46A60761-DDB5-408C-AB32-BE2854411E2C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{24ED7024-F466-4085-BF9A-09974CBDD23F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{24ED7024-F466-4085-BF9A-09974CBDD23F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{24ED7024-F466-4085-BF9A-09974CBDD23F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{24ED7024-F466-4085-BF9A-09974CBDD23F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CE2F220B-5C16-4BE2-9991-4FF7270C1E73}
+	EndGlobalSection
+EndGlobal
